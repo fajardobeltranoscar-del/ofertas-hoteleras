@@ -1,0 +1,70 @@
+body {
+    font-family: Arial,sans-serif;
+    background: rgb(151, 61, 61);
+    margin: 0;
+    padding:20px;
+}
+h1 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: azure;
+}
+.hotel {
+    background: rgb(244, 244, 255);
+    border-radius: 12px;
+    box-shadow: 0 4px 10px
+    rgba(0,0,0.1);
+    padding: 20px;
+    margin-bottom: 25px;
+    transition: transform 0,2s ease,
+    box-shadow 0,2s ease;
+
+}
+.hotel:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 18px
+    rgba(0,0,0.1);b
+}
+.hotel h2{
+    margin-top: 0;
+    color: #0071c2;
+    font-size: 22px;
+}
+.estrellas {
+    font-size: 20px;
+ color: #f5c518;
+
+}
+.estrellas::before {
+    content: "";
+    letter-spacing: 3px;
+    background: linear-gradient(90deg,f5c518 calc(--ountuacion,0)*20%),
+     #ccc calc(var(puntuacion,0)*20%);
+     -webkit-background-clip: text;
+     -webkit-text-fill-color: transparent;
+}
+.ubicacion{
+    color:#0f0f0f;
+    font-size: 14px;
+    margin-bottom: 10px;   
+}
+.opiniones {
+    margin-top: 15 px;
+    padding: 10px;
+    background: #e4e2da;
+    border-left: 4px solid #0071c2;
+    border-radius: 6px;
+
+}
+ .opiniones strong{
+    display: block;
+    margin-bottom: 5px;
+    color:#333;
+
+
+ }
+ .opiniones p{
+    margin: 5px 0;
+    font-size: 14px;
+ }
+ 

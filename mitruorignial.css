@@ -1,0 +1,235 @@
+body {
+  background: #030007;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  height: 100%;
+  font-family: 'Segoe UI', sans-serif;
+  padding-top: 40px;
+  margin: 0;
+}
+
+header h1 {
+  font-size: 2rem;
+  color: #e7e4ec;
+  margin-bottom: 40px;
+  text-align: center;
+  letter-spacing: 1px;
+}
+
+img {
+  width: 500px;
+  height: auto;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+iframe {
+  display: block;
+  max-width: 50%;
+  border: 0;
+  border-radius: 10px;
+  margin-bottom: 40px;
+}
+
+.container {
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-bottom: 60px;
+}
+
+.icon-box {
+  background: #1e1e1e;
+  border-radius: 16px;
+  padding: 20px;
+  width: 120px;
+  height: 120px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 0 15px rgba(21, 32, 190, 0.1);
+  transition: all 0.3s ease;
+}
+
+.icon-box:hover {
+  box-shadow: 0 0 25px rgba(13, 194, 240, 0.3);
+  transform: translateY(-5px);
+}
+
+.icon {
+  width: 80px;
+  height: 80px;
+  fill: none;
+  stroke: #f6f6f7;
+  stroke-width: 3;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.icon-box:hover .icon {
+  stroke: #080101;
+  transform: scale(1.1);
+}
+
+.icon-box p {
+  margin-top: 10px;
+  font-size: 16px;
+  color: #f8f7f7;
+  letter-spacing: 0.5px;
+}
+
+.wifi circle {
+  fill: #000503;
+}
+.eye circle:last-child {
+  fill: #000503;
+}
+
+.valoraciones {
+  width: 80%;
+  max-width: 500px;
+  margin: 40px auto;
+  background: #070000;   
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.valoraciones h3 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.valoraciones p {
+  margin: 0 0 5px 0;
+  font-weight: 500;
+  color: #ebeaee;
+}
+
+.barra-fondo {
+  background: #ddd;
+  height: 10px;
+  border-radius: 5px;
+  margin-bottom: 15px;
+}
+
+.barra-relleno {
+  background: #0a20e9;
+  height: 10px;
+  border-radius: 5px;
+}
+
+/* ============================ */
+/* ===== ESTILOS RESPONSIVOS === */
+/* ============================ */
+
+@media (max-width: 1024px) {
+  img {
+    width: 80%;
+  }
+
+  iframe {
+    max-width: 70%;
+  }
+
+  .icon-box {
+    width: 100px;
+    height: 100px;
+  }
+
+  .icon {
+    width: 70px;
+    height: 70px;
+  }
+}
+
+@media (max-width: 768px) {
+  body {
+    padding-top: 30px;
+  }
+
+  header h1 {
+    font-size: 1.8rem;
+    margin-bottom: 30px;
+  }
+
+  img {
+    width: 90%;
+  }
+
+  iframe {
+    max-width: 90%;
+  }
+
+  .container {
+    gap: 20px;
+  }
+
+  .icon-box {
+    width: 90px;
+    height: 90px;
+    padding: 15px;
+  }
+
+  .icon {
+    width: 60px;
+    height: 60px;
+  }
+
+  .icon-box p {
+    font-size: 14px;
+  }
+
+  .valoraciones {
+    width: 90%;
+  }
+}
+
+@media (max-width: 480px) {
+  body {
+    padding-top: 20px;
+  }
+
+  header h1 {
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+  }
+
+  img {
+    width: 95%;
+  }
+
+  iframe {
+    max-width: 95%;
+  }
+
+  .container {
+    gap: 15px;
+  }
+
+  .icon-box {
+    width: 80px;
+    height: 80px;
+    padding: 10px;
+  }
+
+  .icon {
+    width: 50px;
+    height: 50px;
+  }
+
+  .icon-box p {
+    font-size: 12px;
+  }
+
+  .valoraciones {
+    width: 95%;
+    padding: 15px;
+  }
+}
